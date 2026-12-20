@@ -1,8 +1,8 @@
 import pandas as pd
+import joblib
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.model_selection import train_test_split
-import joblib
 data=pd.read_csv('email.csv')
 data = pd.DataFrame(data)
 data = data[data['Category'].isin(['ham', 'spam'])]
